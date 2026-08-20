@@ -1,4 +1,4 @@
-# Frequencia-Sumarizacao
+# Extractive-Text-Summarizer
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/o0Junny0o/Frequencia-Sumarizacao/blob/main/Ipn_frequenciaSumariza%C3%A7%C3%A3o.ipynb)
 
 This repository contains a Jupyter Notebook that demonstrates an extractive text summarization technique based on word frequency. The notebook processes Portuguese text, identifies the most important sentences, and generates a summary. It also includes examples of web scraping for content summarization and basic NLP tasks using spaCy.
